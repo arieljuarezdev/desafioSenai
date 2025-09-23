@@ -25,7 +25,7 @@ function isComplete(x) {
     else {
         console.log(getInfo)
         console.log(arr.length)
-        localStorage.clear();
+        localStorage.removeItem("course");
         window.location.assign("../pages/test.html")
 
     }

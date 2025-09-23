@@ -1,11 +1,13 @@
 screen = document.querySelector("#screen") //tela pra reprodução
 feed = document.querySelector("#feedback") //tela pra reprodução
-
 index = 0 // identificador do bloco de texto a ser inserido na tela
 start = false // identificador de se o conteúdo foi iniciado
+getItem = localStorage.getItem("index")// paremetro da função remind que verifica se o usário já havia começado os exercicios
 
+//quantidade de oportunidade que o usuário possui para acertar cada exercicio
 var chances = 3
 
+//exercicios
 quests = [
     `<form id="test_1" action="#">
                     <b>Em quais dispositivos podemos criar Playlists no Spotify?</b>
@@ -63,29 +65,37 @@ quests = [
                         </span>
                         <input id="anws_3" class="submit" type="button" value="Enviar" onclick=anwser(this.id)>
                     </div>
-                </form>`
+                </form>`,
+                `<div class="ending">
+                    <b>É isso ai!</b>
+                    <p>Agora você já sabe como criar suas playlists no Spotify.</p>
+  
+                    <b>Até a Proxima!</b>
+                </div>`
 ]
 
+// mensagem de erro e acerto
 feedbacks = [
-    `<p> Infelizmente a resposta esta incorreta.</p> <br> <button onclick=cleanForm()> Tente novamente </button>`,// 0
-    `<p> Parabéns sua resposta esta correta! </p> <button style="color: aqua" onclick=insertQuests(++index)> continuar </>`,// 1
+    `<div class=feedback> <p> Infelizmente a resposta esta incorreta.</p> <br> <button onclick=cleanForm()> Tente novamente </button></div>`,// 0
+    `<div class=feedback> <p> Parabéns sua resposta esta correta! </p> <button onclick=insertQuests(++index)> continuar </button> </></div>`,// 1
 
-    `<p> A resposta correta é <br> Em ambos os dispositivos.</p> 
-        <button style="color: aqua" onclick=insertQuests(++index)> continuar </button> `,// pergunta 1 // 2
+    `<div class=feedback><p> A resposta correta é <br> Em ambos os dispositivos.</p> 
+     <button onclick=insertQuests(++index)> continuar </button></div>`,// pergunta 1 // 2
 
-    `<p> A resposta correta é <br> Biblioteca e Abrir o app.</p><br>
-        <button style="color: aqua" onclick=insertQuests(++index)> continuar </button>`,// pergunta 2 // 3
+    `<div class=feedback><p> A resposta correta é <br> Biblioteca e Abrir o app.</p><br><button onclick=insertQuests(++index)> continuar </button></div>`,// pergunta 2 // 3
 
-    `<p> A resposta correta é <br> Biblioteca e Jam.</p><br>
-        <button style="color: aqua" onclick=insertQuests(++index)> continuar </button>`,// pergunta 3 // 4
+    `<div class=feedback><p> A resposta correta é <br> Biblioteca e Jam.</p><br>
+     <button onclick=insertQuests(++index)> continuar </button></div>`,// pergunta 3 // 4
 ]
 
+//valida as respostas dadas pelo usuário e direciona para erros e acertos
 function anwser(id) {
-
-
+    sub = document.getElementsByClassName("submit")
     switch (id) {
         case "anws_1":
             form = document.getElementsByClassName("group_options")
+
+            console.log(sub[0])
 
             corr_1 = "c"
             let anws_1
@@ -98,23 +108,24 @@ function anwser(id) {
 
             if (anws_1 == corr_1) {
                 chances = 3
-                console.log("acertou")
-                console.log("chances: ", chances)
+            
+                feed.style.display = "flex"
                 feed.innerHTML += feedbacks[1]
+
             } else {
 
                 if (chances > 1) {
                     chances--
-                    console.log("chances: ", chances)
-                    console.log("errou")
 
+
+                    feed.style.display = "flex"
                     feed.innerHTML += feedbacks[0]
 
 
                 } else {
                     chances = 3
+                    feed.style.display = "flex"
                     feed.innerHTML += feedbacks[2]
-                    console.log("mostrar a certa")
                 }
 
             }
@@ -130,31 +141,28 @@ function anwser(id) {
 
             for (i = 0; i < slc_anws.length; i++) {
                 anws_2.push(slc_anws[i].value)
-                console.log(slc_anws[i].value)
             }
 
             for (i = 0; i < anws_2.length; i++) {
-                console.log(anws_2[i], corr_2[i])
                 if (anws_2[i] == corr_2[i]) {
                     count++
                 }
             }
 
-            console.log(count)
-
             if (count > 1) {
                 chances = 3
-                console.log("acertou")
+                feed.style.display = "flex"
                 feed.innerHTML += feedbacks[1]
             } else {
 
                 if (chances > 1) {
                     chances--
+                    feed.style.display = "flex"
                     feed.innerHTML += feedbacks[0]
-                    console.log("errou")
 
                 } else {
                     chances = 3
+                    feed.style.display = "flex"
                     feed.innerHTML += feedbacks[3]
                 }
 
@@ -171,9 +179,7 @@ function anwser(id) {
 
 
             for (i = 0; i < check.length; i++) {
-                console.log(check[i])
                 if (check[i].checked) {
-                    console.log(check[i].value)
 
                     anws_3.push(check[i].value)
                 }
@@ -188,17 +194,18 @@ function anwser(id) {
 
             if (points > 1) {
                 chances = 3
-                console.log("acertou")
+                feed.style.display = "flex"
                 feed.innerHTML += feedbacks[1]
             } else {
 
                 if (chances > 1) {
                     chances--
+                    feed.style.display = "flex"
                     feed.innerHTML += feedbacks[0]
-                    console.log("errou")
 
                 } else {
                     chances = 3
+                    feed.style.display = "flex"
                     feed.innerHTML += feedbacks[4]
                 }
 
@@ -209,9 +216,11 @@ function anwser(id) {
 
 }
 
+//insere os exercicios na tela
 function insertQuests(index) {
     screen.innerHTML = ""
     feed.innerHTML = ""
+    feed.style.display = "none"
 
     if (!start) {
         screen.innerHTML += quests[index]
@@ -219,24 +228,41 @@ function insertQuests(index) {
     }
 
     screen.innerHTML += quests[index]
-
+    // }
 }
 
+// limpa o formulário e remove popups 
 function cleanForm() {
+    if (getItem != index) {
+        localStorage.setItem("index", index)
+    }
+
     form = document.querySelectorAll("input")
     select = document.querySelectorAll("select")
 
+    feed.innerHTML = ""
+    feed.style.display = "none"
+
     form.forEach(input => {
-        if(input.type == "radio" || input.type == "checkbox"){
-            console.log("limpei EAI!!!!")
+        if (input.type == "radio" || input.type == "checkbox") {
             input.checked = false
         }
     });
 
     select.forEach(input => {
-        console.log(input)
         input.value = "null"
     })
 
-    console.log(form)
 }
+
+//verifica se o usuário já havia começado os exercicios e volta de onde parou caso já tenha começado
+function remind(getItem) {
+    if (getItem) {
+        screen.innerHTML = ""
+        screen.innerHTML += quests[getItem]
+
+        localStorage.removeItem("index")
+    }
+}
+
+remind(getItem)

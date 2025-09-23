@@ -136,8 +136,10 @@ main .display .comp_2 .img_info_comp {
   width: 20vw;
   height: 15vh;
   border-radius: 0.5vw;
-  font-size: 1.5vw p;
-  font-size-width: 16vw;
+}
+main .display .comp_2 .img_info_comp p {
+  width: 16vw;
+  font-size: 1.5vw;
 }
 main .display .comp_2 .img_info_comp .info img {
   width: 1vw;

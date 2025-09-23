@@ -43,7 +43,7 @@ main {
             font-size: 1.5vw;
         }
 
-        .btn{
+        .btn {
             display: flex;
             justify-content: center;
             align-items: center;
@@ -55,6 +55,55 @@ main {
             text-align: center;
             background-color: #34D399;
             border-radius: .5vw;
+        }
+    }
+
+    #feedback {
+
+        z-index: 1;
+        display: none;
+        position: absolute;
+        border-radius: .5vw;
+        text-align: center;
+
+        font-size: 1.5vw;
+        background-color: #34D399;
+        width: 25vw;
+        height: 18vh;
+
+        right: 38.5vw;
+        bottom: 25vw;
+
+        border: .1vw solid #1E3A70;
+
+        .feedback {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            width: 100%;
+
+            p {
+                margin: .5vw;
+                text-align: center;
+            }
+
+            button {
+                // text-align: center;
+                font-size: 1vw;
+                color: #D1D5DB;
+                background-color: #1E3A70;
+                border: none;
+
+                width: 7vw;
+                height: 3.5vw;
+
+                border-radius: .5vw;
+                margin: .5vw;
+            }
         }
     }
 
@@ -243,6 +292,25 @@ main {
             width: 10vw;
             border: none;
             cursor: pointer;
+        }
+    }
+
+    .ending{
+        position: absolute;
+
+        right: 33vw;
+        bottom: 48vh;
+
+        display: flex;
+        justify-items: center;
+        align-items: center;
+        flex-direction: column;
+
+        font-size: 1.5vw;
+        p{
+            margin-top: .5vw;
+            margin-bottom: .5vw;
+
         }
     }
 

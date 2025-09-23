@@ -30,6 +30,7 @@ flowchart TD
     D --> F[Exercícios/encerramento]
     E --> F[Exercícios/encerramento]
 
+```
 
 ------------------------------------------------------------------------
 
@@ -67,4 +68,5 @@ ter sido convidado para este desafio.
 Espero poder fazer parte deste time em breve.
 
 Atenciosamente,\
+
 **Ariel Juarez**

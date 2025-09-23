@@ -1,0 +1,184 @@
+main {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 90vh;
+  background-color: #1E3A70;
+}
+main .display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60vw;
+  height: 60vh;
+  background-color: #D1D5DB;
+  border-radius: 0.5vw;
+  margin-bottom: 5vw;
+}
+main .display .screen {
+  position: absolute;
+}
+main .display .comp_1 {
+  position: absolute;
+  left: 25vw;
+  bottom: 15vw;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-around;
+  align-items: center;
+  width: 50vw;
+  color: #1E3A70;
+}
+main .display .comp_1 .texts {
+  font-size: 2vw;
+  width: 25vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+main .display .comp_1 .texts p {
+  font-size: 1.5vw;
+  margin-top: 0.5vw;
+}
+main .display .comp_1 .texts .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 13vw;
+  height: 7vh;
+  background-color: #34D399;
+  border-radius: 0.5vw;
+  margin-top: 2vw;
+  margin-left: 5vw;
+  cursor: pointer;
+}
+main .display .comp_1 img {
+  width: 13vw;
+  border-radius: 0.5vw;
+}
+main .display .comp_2 {
+  position: absolute;
+  left: 25vw;
+  bottom: 15vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 50vw;
+  color: #1E3A70;
+}
+main .display .comp_2 li {
+  cursor: pointer;
+}
+main .display .comp_2 .texts {
+  position: absolute;
+  left: -2vw;
+  bottom: -1.2vw;
+  font-size: 1.5vw;
+  width: 36vw;
+}
+main .display .comp_2 .texts li {
+  margin-top: 0.5vw;
+}
+main .display .comp_2 .texts li img {
+  width: 5vw;
+}
+main .display .comp_2 .texts ol {
+  margin-left: 1vw;
+}
+main .display .comp_2 .texts_comp {
+  position: absolute;
+  left: -2vw;
+  bottom: 2vw;
+  font-size: 1.5vw;
+  width: 36vw;
+}
+main .display .comp_2 .texts_comp li {
+  margin-top: 0.5vw;
+}
+main .display .comp_2 .texts_comp li img {
+  width: 5vw;
+}
+main .display .comp_2 .texts_comp ol {
+  margin-left: 1vw;
+}
+main .display .comp_2 .img_info {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  bottom: 10vw;
+  right: -3.5vw;
+  width: 20vw;
+  height: 15vh;
+  border-radius: 0.5vw;
+  font-size: 1.5vw;
+}
+main .display .comp_2 .img_info p {
+  width: 16vw;
+}
+main .display .comp_2 .img_info .info img {
+  width: 1vw;
+}
+main .display .comp_2 .img_info_comp {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  bottom: 10vw;
+  right: -3vw;
+  width: 20vw;
+  height: 15vh;
+  border-radius: 0.5vw;
+  font-size: 1.5vw p;
+  font-size-width: 16vw;
+}
+main .display .comp_2 .img_info_comp .info img {
+  width: 1vw;
+}
+main .display .comp_2 .info {
+  width: 15vw;
+  border-radius: 0.5vw;
+}
+main .display .comp_2 .finish {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 1vw;
+  bottom: 2vw;
+  width: 10vw;
+  height: 8vh;
+  border-radius: 0.5vw;
+  font-size: 2vw;
+  text-decoration: none;
+  background-color: #34D399;
+  color: #1E3A70;
+  cursor: pointer;
+}
+main footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 60vw;
+  height: 7.5vh;
+  background-color: #34D399;
+  margin-top: 52.5vh;
+  border-top: 0.2vw solid #1E3A70;
+  border-radius: 0vw 0vw 0.5vw 0.5vw;
+}
+main footer .material-symbols-outlined {
+  color: #1E3A70;
+  font-size: 3vw;
+  margin-left: 3vw;
+  margin-right: 3vw;
+  cursor: pointer;
+  display: none;
+}/*# sourceMappingURL=mobile.css.map */

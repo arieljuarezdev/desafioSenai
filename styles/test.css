@@ -1,0 +1,209 @@
+main {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 90vh;
+  background-color: #1E3A70;
+  color: #1E3A70;
+}
+main .display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60vw;
+  height: 60vh;
+  background-color: #D1D5DB;
+  border-radius: 0.5vw;
+  margin-bottom: 5vw;
+}
+main .display .screen {
+  position: absolute;
+}
+main .scr_quest {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4vw;
+  right: 31vw;
+  bottom: 20vw;
+}
+main .scr_quest b {
+  font-size: 1.5vw;
+}
+main .scr_quest .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3vw;
+  width: 10vw;
+  height: 5vh;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  background-color: #34D399;
+  border-radius: 0.5vw;
+}
+main #test_1 {
+  position: absolute;
+  bottom: 16vw;
+  right: 30vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1vw;
+}
+main #test_1 b {
+  font-size: 1.5vw;
+}
+main #test_1 .radio_box {
+  display: flex;
+  flex-direction: row;
+  text-align: right;
+  width: 31vw;
+}
+main #test_1 .radio_box span {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 10vw;
+  margin-left: 2vw;
+}
+main #test_1 .radio_box span label {
+  margin-left: 1vw;
+}
+main #test_1 input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2vw;
+  height: 8vh;
+  border-radius: 0.5vw;
+  font-size: 2vw;
+  text-decoration: none;
+  background-color: #34D399;
+  color: #1E3A70;
+}
+main #test_1 .submit {
+  margin-top: 5vw;
+  width: 10vw;
+  border: none;
+  cursor: pointer;
+}
+main #test_2 {
+  position: absolute;
+  bottom: 18vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3vw;
+  right: 26vw;
+}
+main #test_2 .title {
+  font-size: 1.5vw;
+  margin-bottom: 1vw;
+}
+main #test_2 input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2vw;
+  height: 8vh;
+  border-radius: 0.5vw;
+  font-size: 2vw;
+  text-decoration: none;
+  background-color: #34D399;
+  color: #1E3A70;
+}
+main #test_2 select {
+  width: 7vw;
+  font-size: 1vw;
+  color: #1E3A70;
+  text-align: center;
+}
+main #test_2 .submit {
+  margin-top: 4vw;
+  width: 10vw;
+  border: none;
+  cursor: pointer;
+}
+main #test_3 {
+  position: absolute;
+  bottom: 15vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3vw;
+  right: 28vw;
+}
+main #test_3 .title {
+  text-align: center;
+  font-size: 1.5vw;
+  margin-bottom: 1vw;
+  width: 45vw;
+}
+main #test_3 input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1.5vw;
+  height: 8vh;
+  border-radius: 0.5vw;
+  font-size: 2vw;
+  text-decoration: none;
+  background-color: #34D399;
+  color: #1E3A70;
+}
+main #test_3 .checkboxes {
+  display: flex;
+  flex-direction: column;
+}
+main #test_3 .checkboxes span {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin: -0.5vw;
+}
+main #test_3 .checkboxes span input {
+  margin-right: 1vw;
+}
+main #test_3 select {
+  width: 7vw;
+  font-size: 1vw;
+  color: #1E3A70;
+  text-align: center;
+}
+main #test_3 .submit {
+  margin-top: 2.5vw;
+  width: 10vw;
+  border: none;
+  cursor: pointer;
+}
+main footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 60vw;
+  height: 7.5vh;
+  background-color: #34D399;
+  margin-top: 52.5vh;
+  border-top: 0.2vw solid #1E3A70;
+  border-radius: 0vw 0vw 0.5vw 0.5vw;
+}
+main footer .material-symbols-outlined {
+  color: #1E3A70;
+  font-size: 3vw;
+  margin-left: 3vw;
+  margin-right: 3vw;
+  cursor: pointer;
+  display: none;
+}/*# sourceMappingURL=test.css.map */

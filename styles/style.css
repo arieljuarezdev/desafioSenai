@@ -1,0 +1,59 @@
+@charset "UTF-8";
+/*
+
+Cor Primária: #1E3A8A (Azul Marinho)
+Cor de Destaque: #34D399 (Verde Esmeralda)
+Cor de Texto/Secundária: #   (Cinza Claro)
+
+*/
+.list-courses {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100vw;
+  height: 15vh;
+  margin-top: 5vh;
+}
+.list-courses .box-course {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #1E3A8A;
+  height: 45vh;
+  width: 18vw;
+  border-radius: 0.5vw;
+}
+.list-courses .box-course img {
+  width: 15vw;
+  border-radius: 0.5vw;
+  margin-bottom: 1vw;
+}
+.list-courses .box-course .title-course {
+  color: #D1D5DB;
+  font-size: 1.2vw;
+  width: 15vw;
+  text-align: center;
+}
+.list-courses .box-course .button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1vh;
+  width: 15vw;
+  height: 7.5vh;
+  background-color: #34D399;
+  color: #D1D5DB;
+  -webkit-text-stroke: 0.15vh #1E3A8A;
+  border: none;
+  border-radius: 0.5vw;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.list-courses .box-course .button h2 {
+  font-size: 1.5vw;
+}
+.list-courses .box-course .subs {
+  font-size: 0.5vw;
+}/*# sourceMappingURL=style.css.map */

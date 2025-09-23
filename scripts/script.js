@@ -77,5 +77,32 @@ function insertTexts(id) {
     }
 }
 
+function deviceDetect() {
 
+    if (window.matchMedia("(orientation: portrait)").matches) {
+        console.log("Celular em modo retrato 📱");
+        // alert("por gentileza, vire o dispositivo para melhor aproveitamente do conteúdo")
+        main = document.querySelector("main")
+
+        main.innerHTML = ""
+        main.innerHTML += `<div id=port> 
+            <span class="material-symbols-outlined"> mobile_rotate</span>
+            <b class="mobile">Atenção!</b>
+            <p> <b>Vire o dispositivo e recarregue a  página</b> para melhor aproveitamento. </p>
+       </div>`
+
+        console.log(main)
+
+      } else {
+        console.log("Celular em modo paisagem 📱↔️");
+      }
+}
+// deviceDetect()
 insertTexts(index)
+
+
+if (window.matchMedia("(orientation: portrait)").matches) {
+    console.log("Celular em modo retrato 📱");
+  } else {
+    console.log("Celular em modo paisagem 📱↔️");
+  }

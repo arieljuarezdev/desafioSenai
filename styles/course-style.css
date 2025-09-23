@@ -158,3 +158,13 @@ main footer .material-symbols-outlined {
   cursor: pointer;
   display: none;
 }/*# sourceMappingURL=course-style.css.map */
+
+
+
+
+@media (max-width: 900px) {
+
+  .device{
+    margin-right: 2vw;
+  }
+}

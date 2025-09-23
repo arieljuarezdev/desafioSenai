@@ -81,7 +81,7 @@ main {
             }
         }
 
-        .comp_2{
+        .comp_2 {
             position: absolute;
             left: 25vw;
             bottom: 15vw;
@@ -96,11 +96,11 @@ main {
 
             color: #1E3A70;
 
-            li{
+            li {
                 cursor: pointer;
             }
 
-            .texts{
+            .texts {
                 position: absolute;
                 left: -2vw;
                 bottom: -1.2vw;
@@ -109,20 +109,20 @@ main {
                 font-size: 1.5vw;
                 width: 36vw;
 
-                li{
+                li {
                     margin-top: .5vw;
-                    
-                    img{
+
+                    img {
                         width: 5vw;
                     }
                 }
 
-                ol{
+                ol {
                     margin-left: 1vw;
                 }
             }
 
-            .texts_comp{
+            .texts_comp {
                 position: absolute;
                 left: -2vw;
                 bottom: 2vw;
@@ -131,20 +131,20 @@ main {
                 font-size: 1.5vw;
                 width: 36vw;
 
-                li{
+                li {
                     margin-top: .5vw;
-                    
-                    img{
+
+                    img {
                         width: 5vw;
                     }
                 }
 
-                ol{
+                ol {
                     margin-left: 1vw;
                 }
             }
 
-            .img_info{
+            .img_info {
                 position: absolute;
 
                 display: flex;
@@ -161,17 +161,17 @@ main {
                 border-radius: .5vw;
                 font-size: 1.5vw;
 
-                p{
+                p {
                     width: 16vw;
                 }
 
-        
-                .info img{
+
+                .info img {
                     width: 1vw;
                 }
             }
 
-            .img_info_comp{
+            .img_info_comp {
                 position: absolute;
 
                 display: flex;
@@ -187,24 +187,24 @@ main {
                 height: 15vh;
 
                 border-radius: .5vw;
-                
-                p{
+
+                p {
                     width: 16vw;
                     font-size: 1.5vw
                 }
 
-        
-                .info img{
+
+                .info img {
                     width: 1vw;
                 }
             }
 
-            .info{
+            .info {
                 width: 15vw;
                 border-radius: .5vw;
             }
 
-            .finish{
+            .finish {
                 display: none;
                 justify-content: center;
                 align-items: center;
@@ -226,7 +226,7 @@ main {
                 cursor: pointer;
             }
         }
-        
+
 
     }
 

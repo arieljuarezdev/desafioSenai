@@ -56,4 +56,26 @@ Cor de Texto/Secundária: #   (Cinza Claro)
 }
 .list-courses .box-course .subs {
   font-size: 0.5vw;
+}
+
+#port {
+  font-size: 6vw;
+  text-align: center;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #34D399;
+  color: #1E3A8A;
+  width: 100%;
+  height: 50%;
+}
+#port span {
+  font-size: 30vw;
+  margin-bottom: 4vw;
+}
+#port .mobile {
+  font-size: 11vw;
+  margin-top: 5vw;
 }/*# sourceMappingURL=style.css.map */

@@ -66,7 +66,8 @@ quests = [
                         <input id="anws_3" class="submit" type="button" value="Enviar" onclick=anwser(this.id)>
                     </div>
                 </form>`,
-                `<div class="ending">
+
+    `<div class="ending">
                     <b>É isso ai!</b>
                     <p>Agora você já sabe como criar suas playlists no Spotify.</p>
   
@@ -90,128 +91,131 @@ feedbacks = [
 
 //valida as respostas dadas pelo usuário e direciona para erros e acertos
 function anwser(id) {
-    sub = document.getElementsByClassName("submit")
-    switch (id) {
-        case "anws_1":
-            form = document.getElementsByClassName("group_options")
 
-            console.log(sub[0])
+    if (feed.style.display == "flex") {
 
-            corr_1 = "c"
-            let anws_1
+    } else {
 
-            for (i = 0; i < form.length; i++) {
-                if (form[i].checked) {
-                    anws_1 = form[i].value
+        switch (id) {
+            case "anws_1":
+                form = document.getElementsByClassName("group_options")
+
+
+                corr_1 = "c"
+                let anws_1
+
+                for (i = 0; i < form.length; i++) {
+                    if (form[i].checked) {
+                        anws_1 = form[i].value
+                    }
                 }
-            }
 
-            if (anws_1 == corr_1) {
-                chances = 3
-            
-                feed.style.display = "flex"
-                feed.innerHTML += feedbacks[1]
-
-            } else {
-
-                if (chances > 1) {
-                    chances--
-
+                if (anws_1 == corr_1) {
+                    chances = 3
 
                     feed.style.display = "flex"
-                    feed.innerHTML += feedbacks[0]
-
+                    feed.innerHTML += feedbacks[1]
 
                 } else {
+
+                    if (chances > 1) {
+                        chances--
+
+                        feed.style.display = "flex"
+                        feed.innerHTML += feedbacks[0]
+
+
+                    } else {
+                        chances = 3
+                        feed.style.display = "flex"
+                        feed.innerHTML += feedbacks[2]
+                    }
+
+                }
+
+                break;
+
+            case "anws_2":
+                slc_anws = document.getElementsByClassName("slc_anws")
+
+                let anws_2 = []
+                let corr_2 = ["bibl", "open"]
+                let count = 0
+
+                for (i = 0; i < slc_anws.length; i++) {
+                    anws_2.push(slc_anws[i].value)
+                }
+
+                for (i = 0; i < anws_2.length; i++) {
+                    if (anws_2[i] == corr_2[i]) {
+                        count++
+                    }
+                }
+
+                if (count > 1) {
                     chances = 3
                     feed.style.display = "flex"
-                    feed.innerHTML += feedbacks[2]
-                }
-
-            }
-
-            break;
-
-        case "anws_2":
-            slc_anws = document.getElementsByClassName("slc_anws")
-
-            let anws_2 = []
-            let corr_2 = ["bibl", "open"]
-            let count = 0
-
-            for (i = 0; i < slc_anws.length; i++) {
-                anws_2.push(slc_anws[i].value)
-            }
-
-            for (i = 0; i < anws_2.length; i++) {
-                if (anws_2[i] == corr_2[i]) {
-                    count++
-                }
-            }
-
-            if (count > 1) {
-                chances = 3
-                feed.style.display = "flex"
-                feed.innerHTML += feedbacks[1]
-            } else {
-
-                if (chances > 1) {
-                    chances--
-                    feed.style.display = "flex"
-                    feed.innerHTML += feedbacks[0]
-
+                    feed.innerHTML += feedbacks[1]
                 } else {
+
+                    if (chances > 1) {
+                        chances--
+                        feed.style.display = "flex"
+                        feed.innerHTML += feedbacks[0]
+
+                    } else {
+                        chances = 3
+                        feed.style.display = "flex"
+                        feed.innerHTML += feedbacks[3]
+                    }
+
+                }
+
+                break
+
+            case "anws_3":
+                check = document.getElementsByClassName("checkbox")
+
+                anws_3 = []
+                corr_3 = ["a", "c"]
+                points = 0
+
+
+                for (i = 0; i < check.length; i++) {
+                    if (check[i].checked) {
+
+                        anws_3.push(check[i].value)
+                    }
+                }
+
+                for (i = 0; i < anws_3.length; i++) {
+                    if (anws_3[i] == corr_3[i]) {
+                        points++
+                    }
+                }
+
+
+                if (points > 1) {
                     chances = 3
                     feed.style.display = "flex"
-                    feed.innerHTML += feedbacks[3]
-                }
-
-            }
-
-            break
-
-        case "anws_3":
-            check = document.getElementsByClassName("checkbox")
-
-            anws_3 = []
-            corr_3 = ["a", "c"]
-            points = 0
-
-
-            for (i = 0; i < check.length; i++) {
-                if (check[i].checked) {
-
-                    anws_3.push(check[i].value)
-                }
-            }
-
-            for (i = 0; i < anws_3.length; i++) {
-                if (anws_3[i] == corr_3[i]) {
-                    points++
-                }
-            }
-
-
-            if (points > 1) {
-                chances = 3
-                feed.style.display = "flex"
-                feed.innerHTML += feedbacks[1]
-            } else {
-
-                if (chances > 1) {
-                    chances--
-                    feed.style.display = "flex"
-                    feed.innerHTML += feedbacks[0]
-
+                    feed.innerHTML += feedbacks[1]
                 } else {
-                    chances = 3
-                    feed.style.display = "flex"
-                    feed.innerHTML += feedbacks[4]
+
+                    if (chances > 1) {
+                        chances--
+                        feed.style.display = "flex"
+                        feed.innerHTML += feedbacks[0]
+
+                    } else {
+                        chances = 3
+                        feed.style.display = "flex"
+                        feed.innerHTML += feedbacks[4]
+                    }
+
                 }
 
-            }
-
-            break;
+                break;
+        }
     }
 
 }
